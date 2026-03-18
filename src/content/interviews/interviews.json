@@ -1,0 +1,42 @@
+[
+  {
+    "id": "intervista-spreaker-1",
+    "title": "Business e mindset con Riccardo Mancinelli",
+    "type": "spreaker",
+    "embedId": "41718315",
+    "coverUrl": "https://d3wo5wojvuv7l.cloudfront.net/images.spreaker.com/original/3de69d9fc5e9d8ba2dd4d5fd526fb764.jpg"
+  },
+  {
+    "id": "innoteam",
+    "title": "Innoteam",
+    "type": "youtube",
+    "embedId": "LC1Nul3RQuQ"
+  },
+  {
+    "id": "che-vita-da-marketer",
+    "title": "Che Vita da Marketer",
+    "type": "spreaker",
+    "embedId": "31842876",
+    "coverUrl": "https://d3wo5wojvuv7l.cloudfront.net/images.spreaker.com/original/e60ad5ff5b8475515c943d495ab819c8.jpg"
+  },
+  {
+    "id": "smu",
+    "title": "SMU",
+    "type": "youtube",
+    "embedId": "4K5xFpNXwU0"
+  },
+  {
+    "id": "pardes",
+    "title": "Pardes",
+    "type": "spreaker",
+    "embedId": "20705787",
+    "coverUrl": "https://d3wo5wojvuv7l.cloudfront.net/images.spreaker.com/original/5c9cd0c5d4f3c5a663a08e7d57e6aa63.jpg"
+  },
+  {
+    "id": "we-are-makers",
+    "title": "We are makers",
+    "type": "spreaker",
+    "embedId": "16509653",
+    "coverUrl": "https://d3wo5wojvuv7l.cloudfront.net/images.spreaker.com/original/8132e778f74f04affdcfcc87e99bd6da.jpg"
+  }
+]

@@ -1,0 +1,53 @@
+---
+interface Props {
+  substackUrl?: string;
+}
+
+const { substackUrl = 'https://stackdecisions.substack.com' } = Astro.props;
+---
+
+<section class="newsletter-cta">
+  <div class="cta-badges">
+    <span class="badge-it">Podcast IT</span>
+    <span class="badge-arrow">&rarr;</span>
+    <span class="badge-en">Newsletter EN</span>
+  </div>
+  <h2>Stack Decisions</h2>
+  <p>La newsletter in inglese che rielabora gli insight dal podcast italiano: tecnologia, business e innovazione per un pubblico globale.</p>
+  <a href={substackUrl} target="_blank" rel="noopener" class="btn">
+    Subscribe Free on Substack &rarr;
+  </a>
+</section>
+
+<style>
+  .cta-badges {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .badge-it {
+    background: rgba(56, 189, 248, 0.2);
+    color: var(--color-primary);
+    padding: 0.25rem 0.75rem;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 0.8rem;
+  }
+
+  .badge-en {
+    background: rgba(244, 114, 182, 0.2);
+    color: var(--color-accent);
+    padding: 0.25rem 0.75rem;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 0.8rem;
+  }
+
+  .badge-arrow {
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+  }
+</style>

@@ -1,0 +1,82 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import NewsletterCTA from '../components/NewsletterCTA.astro';
+import { getCollection } from 'astro:content';
+
+const entries = await getCollection('books');
+const books = entries.map((e) => e.data);
+---
+
+<BaseLayout title="Libri" description="I libri consigliati e discussi nel podcast Strategia IT">
+  <section class="container page-section">
+    <h1 class="page-title">Libri</h1>
+    <p class="page-sub">I {books.length} libri che hanno ispirato le nostre conversazioni su strategia, tecnologia e business.</p>
+
+    <div class="books-grid">
+      {books.map((book: any) => (
+        <div class="card book-card">
+          <h3 class="book-name">
+            <a href={book.url} target="_blank" rel="noopener">{book.name}</a>
+          </h3>
+          <a href={book.episodeUrl} target="_blank" rel="noopener" class="episode-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            Ascolta l'episodio
+          </a>
+        </div>
+      ))}
+    </div>
+
+    <NewsletterCTA />
+  </section>
+</BaseLayout>
+
+<style>
+  .page-section {
+    padding-top: 3rem;
+  }
+
+  .page-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+
+  .page-sub {
+    color: var(--color-text-muted);
+    margin-bottom: 2rem;
+  }
+
+  .books-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1rem;
+  }
+
+  .book-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+
+  .book-name {
+    font-size: 1.05rem;
+    font-weight: 600;
+  }
+
+  .book-name a {
+    color: var(--color-text);
+  }
+
+  .book-name a:hover {
+    color: var(--color-primary);
+  }
+
+  .episode-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.85rem;
+    color: var(--color-primary);
+  }
+</style>

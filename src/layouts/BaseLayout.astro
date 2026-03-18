@@ -1,0 +1,155 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description = 'Diamo Voce alla Strategia IT - Podcast su tecnologia, business e innovazione' } = Astro.props;
+---
+
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <title>{title} | Strategia IT</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/" class="logo">
+          <span class="logo-icon">&#9881;</span>
+          <span class="logo-text">Strategia <strong>IT</strong></span>
+        </a>
+        <nav class="main-nav">
+          <a href="/">Episodi</a>
+          <a href="/aziende">Aziende</a>
+          <a href="/libri">Libri</a>
+          <a href="/interviste">Interviste</a>
+          <a href="/newsletter">Stack Decisions</a>
+        </nav>
+        <div class="social-links">
+          <a href="https://open.spotify.com/show/4KmEl7Phl6i5WoI28mNiyg" target="_blank" rel="noopener" title="Spotify">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Strategia IT Podcast &mdash; un'iniziativa di <a href="https://refacturing.com" target="_blank" rel="noopener">Refacturing Lab</a></p>
+        <p class="footer-sub">Riflessioni e strategie per adottare la tecnologia nel business</p>
+      </div>
+    </footer>
+
+    <style>
+      .site-header {
+        border-bottom: 1px solid var(--color-border);
+        padding: 1rem 0;
+        position: sticky;
+        top: 0;
+        background: rgba(15, 23, 42, 0.95);
+        backdrop-filter: blur(12px);
+        z-index: 100;
+      }
+
+      .header-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1.5rem;
+      }
+
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-size: 1.2rem;
+        color: var(--color-text);
+        white-space: nowrap;
+      }
+
+      .logo:hover {
+        color: var(--color-primary);
+      }
+
+      .logo-icon {
+        font-size: 1.5rem;
+      }
+
+      .logo-text strong {
+        color: var(--color-primary);
+      }
+
+      .main-nav {
+        display: flex;
+        gap: 1.5rem;
+      }
+
+      .main-nav a {
+        color: var(--color-text-muted);
+        font-size: 0.9rem;
+        font-weight: 500;
+        transition: color 0.2s;
+      }
+
+      .main-nav a:hover {
+        color: var(--color-primary);
+      }
+
+      .social-links {
+        display: flex;
+        gap: 0.75rem;
+      }
+
+      .social-links a {
+        color: var(--color-text-muted);
+        transition: color 0.2s;
+      }
+
+      .social-links a:hover {
+        color: var(--color-primary);
+      }
+
+      .site-footer {
+        border-top: 1px solid var(--color-border);
+        padding: 2rem 0;
+        text-align: center;
+        margin-top: 4rem;
+      }
+
+      .footer-sub {
+        color: var(--color-text-muted);
+        font-size: 0.85rem;
+        margin-top: 0.5rem;
+      }
+
+      @media (max-width: 768px) {
+        .header-inner {
+          flex-wrap: wrap;
+        }
+        .main-nav {
+          order: 3;
+          width: 100%;
+          justify-content: center;
+          gap: 1rem;
+        }
+        .social-links {
+          order: 2;
+        }
+      }
+    </style>
+  </body>
+</html>

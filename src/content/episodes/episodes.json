@@ -1,0 +1,826 @@
+[
+  {
+    "order": 1,
+    "title": "Zwap: Networking Made Easy",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/zwap",
+    "length": 50,
+    "keywords": "luca tamborino frisari saas startup zwap",
+    "id": "1"
+  },
+  {
+    "order": 2,
+    "title": "Slope: Viaggio dalla Consulenza al Prodotto",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/slope",
+    "length": 64,
+    "keywords": "andrea sprega cloud prodotizzazione saas servitizzazione settore alberghiero slope",
+    "id": "2"
+  },
+  {
+    "order": 3,
+    "title": "Mercati Infiniti",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/mercati-infiniti",
+    "length": 43,
+    "keywords": "innovazione irene cassarino mercati startup the doers",
+    "id": "3"
+  },
+  {
+    "order": 4,
+    "title": "Podcast, audiolibri e audio parlato",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/podcast-audiolibri-audioparlato",
+    "length": 159,
+    "keywords": "andrea de cesco google podcast newsletter podcast podcasting spotify storytell substack",
+    "id": "4"
+  },
+  {
+    "order": 5,
+    "title": "La Sostenibilità per Chi produce Contenuti",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/sostenibilita-produttori-di-contenuto",
+    "length": 155,
+    "keywords": "adtech emanuele rampichini engineering iheartmedia monetizzazione podcasting sostenibilità spreaker voxnest",
+    "id": "5"
+  },
+  {
+    "order": 6,
+    "title": "L'ascesa dei FastData fino ad applicazioni di Continuous Intelligence",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/fast-data-continuous-intelligence",
+    "length": 133,
+    "keywords": "ai apache kafka bigdata continuous intelligence dataops dati decision making process fastdata mlops nsdb radicalbit rna saverio veltri time series database",
+    "id": "6"
+  },
+  {
+    "order": 7,
+    "title": "Accessibility Days",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/a11days",
+    "length": 176,
+    "keywords": "accessibilità disabilità evento francesca sbianchi gaad sauro cesaretti stefano ottaviani",
+    "id": "7"
+  },
+  {
+    "order": 8,
+    "title": "Gitbar - Italian Developer Podcast",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/dev-community",
+    "length": 117,
+    "keywords": "community developers podcast sviluppo software telegram",
+    "id": "8"
+  },
+  {
+    "order": 9,
+    "title": "Hai mai Comunicato davvero? - L'opportunità di farsi conoscere",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/comunicazione-efficace",
+    "length": 170,
+    "keywords": "alessio beltrami content marketing metodo scrittura tech writer",
+    "id": "9"
+  },
+  {
+    "order": 10,
+    "title": "Dati come asset strategico",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/data-management",
+    "length": 79,
+    "keywords": "data analytics data engineer data ingestion data integration data lake data management data pipeline data science data visualitation data warehouse",
+    "id": "10"
+  },
+  {
+    "order": 11,
+    "title": "Humane-centered e guidati dall'Etica",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/tangible",
+    "length": 69,
+    "keywords": "ilaria mauric interaction design società benefit tangible ux",
+    "id": "11"
+  },
+  {
+    "order": 12,
+    "title": "Condivisione della Conoscenza come fondamento alle Decisioni",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/condivisioneconoscenza",
+    "length": 72,
+    "keywords": "framework mauro servienti opensource particularsoftware sistemi distribuiti solution architect strategia",
+    "id": "12"
+  },
+  {
+    "order": 13,
+    "title": "Lasciare un Impatto nel Landscape IT migliorando l'Ecosistema e le Persone",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/impatto-ecosistema",
+    "length": 45,
+    "keywords": "apropos business digitiamo founder founder institute francesco fullone giulia tosato grusp innovazione sighup sostenibilità startup",
+    "id": "13"
+  },
+  {
+    "order": 14,
+    "title": "Drawith.me - Disegnare online con la stessa esperienza della carta",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/drawithme-startup",
+    "length": 47,
+    "keywords": "alessandro cipolletti disegno drawith.me startup",
+    "id": "14"
+  },
+  {
+    "order": 15,
+    "title": "Avanscoperta - Dalla Sperimentazione alla diffusione di buona Conoscenza",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/avanscoperta",
+    "length": 62,
+    "keywords": "agile alberto brandolini avanscoperta consulenza eventstorming formazione libri scrum master team training",
+    "id": "15"
+  },
+  {
+    "order": 16,
+    "title": "SparkFabrik - L'innovazione comincia dal Cloud",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/sparkfabrik-su-strategiait",
+    "length": 59,
+    "keywords": "alibaba ceo china unit cloud cloud native google service mesh sparkfabrik sre stefano mainardi",
+    "id": "16"
+  },
+  {
+    "order": 17,
+    "title": "Belka - Come far decollare Prodotti Digitali",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/belkadigital",
+    "length": 63,
+    "keywords": "belka digital design giulio michelon silicon valley speck and tech startup strelka games",
+    "id": "17"
+  },
+  {
+    "order": 18,
+    "title": "Airbag Studio - Sviluppo Mobile",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/airbagstudio",
+    "length": 59,
+    "keywords": "airgbagstudio design formazione iot mobile development ux wearable",
+    "id": "18"
+  },
+  {
+    "order": 19,
+    "title": "Flowing - Sviluppo Progetti Digitali",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/flowing",
+    "length": 58,
+    "keywords": "be development business contratti design devops fe development frameworkless software tech company",
+    "id": "19"
+  },
+  {
+    "order": 20,
+    "title": "Emotional CRM - Maura Cannaviello",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/emotional-crm",
+    "length": 47,
+    "keywords": "academy corsi crm email email marketing automation emotional crm eventi formazione marketing maura cannaviello training web marketing",
+    "id": "20"
+  },
+  {
+    "order": 21,
+    "title": "Officina Agile - Metodologia Agile",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/officinaagile",
+    "length": 60,
+    "keywords": "agile agile coach business emanuel marzini lapo cioni lean matteo betti product owner scrum scrum master software software development",
+    "id": "21"
+  },
+  {
+    "order": 22,
+    "title": "Branded Podcast - Chiara Boracchi e Fabio Bruno",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/branded-podcast",
+    "length": 58,
+    "keywords": "archeostorie blogging brand chiara boracchi comunicazione fabio bruno musei podcasting radio startmeup storia",
+    "id": "22"
+  },
+  {
+    "order": 23,
+    "title": "Transcribe: Dal Podcast alla Pratica",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/transcribe-saas",
+    "length": 9,
+    "keywords": "audio cloud it ita saas speech to text trascrizione",
+    "id": "23"
+  },
+  {
+    "order": 24,
+    "title": "Andrea Saltarello - Decisioni informate in ambito IT",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/decisioni-tecniche",
+    "length": 86,
+    "keywords": "accessibility business cloud cto eventi formazione full remote company",
+    "id": "24"
+  },
+  {
+    "order": 25,
+    "title": "Alex Casalboni - AWS Cloud Computing",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/aws-cloud",
+    "length": 84,
+    "keywords": "amazon aws aws lambda cloud academy cloud computing developer advocate devops faas gdpr infrastructure serverless startup",
+    "id": "25"
+  },
+  {
+    "order": 26,
+    "title": "Alessio Fattorini - Come diventare un Community Manager",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/community-manager",
+    "length": 54,
+    "keywords": "alessio fattorini business community manager it nethesis nethserver opensource",
+    "id": "26"
+  },
+  {
+    "order": 27,
+    "title": "Fabio Biondi - Training per Frontend Developer",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/formazione-per-software-developer",
+    "length": 58,
+    "keywords": "angular cloud community corsi eventi formazione freelance react software development",
+    "id": "27"
+  },
+  {
+    "order": 28,
+    "title": "Alex Pagnoni - CEO e Temporary CTO",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/cto",
+    "length": 66,
+    "keywords": "alex pagnoni community cto innoteam mastermind team",
+    "id": "28"
+  },
+  {
+    "order": 29,
+    "title": "Marco Putelli - Mindset imprenditoriale",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/mindset-imprenditoriale_1",
+    "length": 41,
+    "keywords": "business impresa marco putelli mindset we are makers",
+    "id": "29"
+  },
+  {
+    "order": 30,
+    "title": "Federico Vitiello - Approssimazione Digitale",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/approssimazione-digitale",
+    "length": 61,
+    "keywords": "business corsi digitale federico vitiello pardes sherpa startup startup weekend",
+    "id": "30"
+  },
+  {
+    "order": 31,
+    "title": "Antonello Cordella - Sistemista Italiano",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/sistemista-devops",
+    "length": 33,
+    "keywords": "devops sistemista youtube",
+    "id": "31"
+  },
+  {
+    "order": 32,
+    "title": "Andrea Libertone - Consulenza Google ADS",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/google-ads",
+    "length": 46,
+    "keywords": "advertising andrea libertone consulenza google google ads keywords landing page",
+    "id": "32"
+  },
+  {
+    "order": 33,
+    "title": "Federico Tomassetti - Language Engineering Services",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/language-engineering",
+    "length": 40,
+    "keywords": "ai clearbox.ai cto federico tomassetti info prodotti intelligenza artificiale it language engineering strumenta",
+    "id": "33"
+  },
+  {
+    "order": 34,
+    "title": "Matteo Di Pascale - UX Design e Prodotti Creativi",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/ux-cards",
+    "length": 37,
+    "keywords": "business online cards crowdfunding kickstarter matteo di pascale ux",
+    "id": "34"
+  },
+  {
+    "order": 35,
+    "title": "Data Science con Piero Savastano",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/data-science-piero-savastano",
+    "length": 40,
+    "keywords": "community data driven data science deep learning machine learning piero savastano python reti neurali twitch youtube",
+    "id": "35"
+  },
+  {
+    "order": 36,
+    "title": "Priel Korenfeld - Value Proposition Design",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/value-proposition-design",
+    "length": 58,
+    "keywords": "asset tecnologici bmc business model canvas business online inventarsi un lavoro pardes podcasting priel korenfeld startup the value proposition canvas value proposition design",
+    "id": "36"
+  },
+  {
+    "order": 37,
+    "title": "Testing Business Ideas",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/testing-business-ideas",
+    "length": 11,
+    "keywords": "asset tecnologici esperimenti startup testing business ideas validazione",
+    "id": "37"
+  },
+  {
+    "order": 38,
+    "title": "Team Design",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/team",
+    "length": 13,
+    "keywords": "fabio_bruno innovazione partnership startmeup startup team",
+    "id": "38"
+  },
+  {
+    "order": 39,
+    "title": "Mary Tomasso - Conversation Design",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/conversation-design",
+    "length": 31,
+    "keywords": "",
+    "id": "39"
+  },
+  {
+    "order": 40,
+    "title": "Simone Maranzana - Evolve",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/evolve",
+    "length": 48,
+    "keywords": "amp automatic blocchi business evolve gutenberg it just evolve simone maranzana web agency wordpress",
+    "id": "40"
+  },
+  {
+    "order": 41,
+    "title": "Debora Bottà - User eXperience Design",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/user-experience-design",
+    "length": 48,
+    "keywords": "debora bottà it user experience design ux",
+    "id": "41"
+  },
+  {
+    "order": 42,
+    "title": "Audra Bertolone - Lavoro da Casa",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/lavoro-da-casa",
+    "length": 48,
+    "keywords": "assistente virtuale audra bertolone business corsi lavoro da casa",
+    "id": "42"
+  },
+  {
+    "order": 43,
+    "title": "Siete pronti per pubblicare contenuti?",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/bilancio-contenuti-2019",
+    "length": 8,
+    "keywords": "barbara reverberi business content marketing cto eventi fabio bruno marco putelli podcasting speaker sviluppo software wordpress",
+    "id": "43"
+  },
+  {
+    "order": 44,
+    "title": "Alberto Mattei - Nomadi Digitali",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/nomadi-digitali",
+    "length": 59,
+    "keywords": "digital nomads lavoro remoto lean coffee nomadi digitali progetto comunicazione remote working smart working",
+    "id": "44"
+  },
+  {
+    "order": 45,
+    "title": "Si fa presto a dire Qualità",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/qualita",
+    "length": 40,
+    "keywords": "",
+    "id": "45"
+  },
+  {
+    "order": 46,
+    "title": "Pretotype it - Fa la cosa Giusta!",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/pretotyping",
+    "length": 7,
+    "keywords": "alberto savoia business online leonardo zangrando pretotype pretotyping startup",
+    "id": "46"
+  },
+  {
+    "order": 47,
+    "title": "Matteo Brunati - Civic Hacking",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/civic-hacking",
+    "length": 58,
+    "keywords": "agenda digitale civic hacking content curation erika marconato foia matteo brunati newsletter open data",
+    "id": "47"
+  },
+  {
+    "order": 48,
+    "title": "Nando Pappalardo - Your Inspiration",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/your-inspiration",
+    "length": 67,
+    "keywords": "business online entrepreneur holacracy imprenditore digitale impresa jam stack nando pappalardo plugins woocommerce wordpress",
+    "id": "48"
+  },
+  {
+    "order": 49,
+    "title": "Lorenzo Barbieri - Public Speaking for Geeks",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/public-speaking-for-geeks",
+    "length": 56,
+    "keywords": "ebook lorenzo barbieri microsoft public speaking storytelling ted.com",
+    "id": "49"
+  },
+  {
+    "order": 50,
+    "title": "WordPress: Il nuovo Editor",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/gutenberg-editor",
+    "length": 11,
+    "keywords": "cms gutenberg wordpress",
+    "id": "50"
+  },
+  {
+    "order": 51,
+    "title": "Jacopo Romei - Negoziazione e Risk Management",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/negoziazione-risk-management",
+    "length": 47,
+    "keywords": "agile coaching contratti event storming extreme contracts iaad lean lego serious play negoziazione scuola holden",
+    "id": "51"
+  },
+  {
+    "order": 52,
+    "title": "I Pilastri del Podcast",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/contenuto-e-corsi-pilastri",
+    "length": 17,
+    "keywords": "api asset tecnologici content marketing corsi innovazione mvp podcasting",
+    "id": "52"
+  },
+  {
+    "order": 53,
+    "title": "Priel Korenfeld - Inventarsi un Lavoro",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/priel",
+    "length": 40,
+    "keywords": "business business model canvas design thinking inventarsi un lavoro prielk priel korenfeld",
+    "id": "53"
+  },
+  {
+    "order": 54,
+    "title": "Laura Sgreccia - Warehouse Coworking Factory",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/warehouse",
+    "length": 38,
+    "keywords": "community coworking freelance hub innovazione sociale laura sgreccia startup warehouse",
+    "id": "54"
+  },
+  {
+    "order": 55,
+    "title": "Fabio Bruno - Innovazione tecnologica, sociale e culturale del Sud Italia",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/fabio-bruno",
+    "length": 38,
+    "keywords": "community patreon podcast start me up startup startupmessina",
+    "id": "55"
+  },
+  {
+    "order": 56,
+    "title": "Barbara Reverberi - Insieme è meglio",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/reverberi",
+    "length": 38,
+    "keywords": "barbara reverberi business digital pr eventi freelance network italia giornalismo it strategia",
+    "id": "56"
+  },
+  {
+    "order": 57,
+    "title": "Come si guadagna con un progetto Open Source",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/47-wXfeQg",
+    "length": 9,
+    "keywords": "business opensource software startup strategia strategiait sviluppo software wordpress",
+    "id": "57"
+  },
+  {
+    "order": 58,
+    "title": "Marco Putelli - Vendita Online",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/marco-putelli",
+    "length": 57,
+    "keywords": "artigiano business online marco putelli startup strategia vendita vendita online we are makers",
+    "id": "58"
+  },
+  {
+    "order": 59,
+    "title": "Maria Cristina Lavazza - Experience Design",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/maria-cristina-lavazza",
+    "length": 19,
+    "keywords": "design thinking experience design experience economy human centered design strategia ux design",
+    "id": "59"
+  },
+  {
+    "order": 60,
+    "title": "Chiara Magnani - Business Model Canvas",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/chiara-magnani",
+    "length": 22,
+    "keywords": "business consultant business model canvas chiara magnani data analyst funnel strategia",
+    "id": "60"
+  },
+  {
+    "order": 61,
+    "title": "Marta Pellizzi - Rivoluzione Telegram",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/marta-pellizzi",
+    "length": 14,
+    "keywords": "marta pellizzi smm strategia telegram telegram business",
+    "id": "61"
+  },
+  {
+    "order": 62,
+    "title": "Dati per i nostri Servizi",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/42-SgWhrW",
+    "length": 6,
+    "keywords": "api cto dati web scraping",
+    "id": "62"
+  },
+  {
+    "order": 63,
+    "title": "Giulia Cervone - Il Profilo Copywriting & PR",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/giulia-cervone-intervista",
+    "length": 25,
+    "keywords": "copywriting digitalpr giulia cervone smm",
+    "id": "63"
+  },
+  {
+    "order": 64,
+    "title": "Alessia Camera - Startup Marketing",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/alessia-camera",
+    "length": 21,
+    "keywords": "alessia camera digital marketing growth hacking startup marketing strategie data driven",
+    "id": "64"
+  },
+  {
+    "order": 65,
+    "title": "Incontro con Maurizio La Cava - Lean Presentation Design",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/maurizio-la-cava",
+    "length": 30,
+    "keywords": "comunicazione efficace lean presentation design maurizio la cava presentazioni startup startup pitch",
+    "id": "65"
+  },
+  {
+    "order": 66,
+    "title": "Incontro con Emanuele Vaccari - Penso dunque SEO",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/seo-emanuele-vaccari",
+    "length": 79,
+    "keywords": "emanuele vaccari ev seo podcast seo",
+    "id": "66"
+  },
+  {
+    "order": 67,
+    "title": "Incontro con Andrea Barghigiani - Skills And More",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/skills-and-more",
+    "length": 64,
+    "keywords": "andrea barghigiani codeat marketing seth godin skills and more slack sviluppo software",
+    "id": "67"
+  },
+  {
+    "order": 68,
+    "title": "Incontro con Andrea Libertone - Lead Generation con Google ADS",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/36-XWJcmJ",
+    "length": 20,
+    "keywords": "advertising andrea libertone episodio 36 google ads lead generation strategia it",
+    "id": "68"
+  },
+  {
+    "order": 69,
+    "title": "Business Assistenza centrico",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/business-assistenza-centrico",
+    "length": 9,
+    "keywords": "assistenza chat faq forum knowledge base percezione del cliente problemi support supporto ticket",
+    "id": "69"
+  },
+  {
+    "order": 70,
+    "title": "Jessica Malfatto - Strategie di Digital PR",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/jessica-malfatto",
+    "length": 36,
+    "keywords": "comunicato stampa digital pr giornalisti influencer jessica malfatto startup",
+    "id": "70"
+  },
+  {
+    "order": 71,
+    "title": "Content Marketing attraverso il Podcast",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/33-9npkNu",
+    "length": 9,
+    "keywords": "content marketing podcast post produzione speech to text",
+    "id": "71"
+  },
+  {
+    "order": 72,
+    "title": "Maura Cannaviello - Email Marketing Efficace",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/32-nSg2Vh",
+    "length": 51,
+    "keywords": "email marketing marketing automation maura cannaviello strategie efficaci",
+    "id": "72"
+  },
+  {
+    "order": 73,
+    "title": "Innovazione di Significato",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/31-Y5G1mc",
+    "length": 8,
+    "keywords": "business innovazione software tecnologia web",
+    "id": "73"
+  },
+  {
+    "order": 74,
+    "title": "Davide Rampoldi - Crea il tuo Corso",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/30-KM3Ss5",
+    "length": 55,
+    "keywords": "business corso toastmasters",
+    "id": "74"
+  },
+  {
+    "order": 75,
+    "title": "Anna Porello - Intraprendere, diventa imprenditore di te stesso!",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/intraprendere",
+    "length": 29,
+    "keywords": "azienda business impreditore intraprendere mindset",
+    "id": "75"
+  },
+  {
+    "order": 76,
+    "title": "Massimo Ciaglia - The Startup Canvas",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/thestartupcanvas",
+    "length": 27,
+    "keywords": "business canvas mentor startup",
+    "id": "76"
+  },
+  {
+    "order": 77,
+    "title": "Engineering as Marketing",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/27-wrhM62",
+    "length": 7,
+    "keywords": "business engineering marketing software strategia",
+    "id": "77"
+  },
+  {
+    "order": 78,
+    "title": "Come pubblicare un corso",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/26-Mg4VsZ",
+    "length": 10,
+    "keywords": "business corso strategia",
+    "id": "78"
+  },
+  {
+    "order": 79,
+    "title": "Strumenti importanti",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/25-81Tcn8",
+    "length": 7,
+    "keywords": "business cto software",
+    "id": "79"
+  },
+  {
+    "order": 80,
+    "title": "Comprare o copiare?",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/24-EfCckp",
+    "length": 7,
+    "keywords": "business comprare cto",
+    "id": "80"
+  },
+  {
+    "order": 81,
+    "title": "Da 0 a Startupper",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/23-Ks3dzT",
+    "length": 9,
+    "keywords": "business puntate software startup startupper strategia web",
+    "id": "81"
+  },
+  {
+    "order": 82,
+    "title": "Sistemi Resilienti",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/22-QMBQjF",
+    "length": 12,
+    "keywords": "business it resilienza software strategia",
+    "id": "82"
+  },
+  {
+    "order": 83,
+    "title": "Cose da sapere prima di creare il tuo sito web",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/21-w6Kwk8",
+    "length": 38,
+    "keywords": "business cms intervista software squarespace web worpdress",
+    "id": "83"
+  },
+  {
+    "order": 84,
+    "title": "Che cos'è DevOps",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/20-dwhVfu",
+    "length": 11,
+    "keywords": "business devops it software strategia",
+    "id": "84"
+  },
+  {
+    "order": 85,
+    "title": "La percezione del Cliente",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/19-FnjgrB",
+    "length": 6,
+    "keywords": "business clienti cto strategia",
+    "id": "85"
+  },
+  {
+    "order": 86,
+    "title": "Cosa scegliere per andare online?",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/18-eT2gjz",
+    "length": 14,
+    "keywords": "business cms cto online servizi software",
+    "id": "86"
+  },
+  {
+    "order": 87,
+    "title": "Fallimento come valore (il vero Faas)",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/17-Mkutyz",
+    "length": 6,
+    "keywords": "business errori fallimento software startup web",
+    "id": "87"
+  },
+  {
+    "order": 88,
+    "title": "Collaboratori o Tuttofare?",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/16-tRjcpG",
+    "length": 6,
+    "keywords": "business lavoro strategia sviluppo",
+    "id": "88"
+  },
+  {
+    "order": 89,
+    "title": "Autenticazione più sicura con 2FA",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/15-XbveZb",
+    "length": 7,
+    "keywords": "autenticazione business sicurezza software strategia",
+    "id": "89"
+  },
+  {
+    "order": 90,
+    "title": "Distribuire applicazioni: Come pubblicare app iOS e Android",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/14-tvj8MF",
+    "length": 6,
+    "keywords": "android app apple business development google ios it play store",
+    "id": "90"
+  },
+  {
+    "order": 91,
+    "title": "Come essere veloci per il tuo primo Business Online!",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/13-BwBmMD",
+    "length": 7,
+    "keywords": "business software strategia",
+    "id": "91"
+  },
+  {
+    "order": 92,
+    "title": "5 Modi per raggiungere i tuoi clienti da Mobile",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/12-EXvFZJ",
+    "length": 6,
+    "keywords": "app business chatbot mobile pwa strategiait",
+    "id": "92"
+  },
+  {
+    "order": 93,
+    "title": "Pazienza e Tempi per avviare un'attività di successo",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/11-mqGKet",
+    "length": 6,
+    "keywords": "business it software strategia",
+    "id": "93"
+  },
+  {
+    "order": 94,
+    "title": "MVP: Processo di apprendimento",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/10-z9atj2",
+    "length": 6,
+    "keywords": "business development it lean startup strategia",
+    "id": "94"
+  },
+  {
+    "order": 95,
+    "title": "Come Monitorare i tuoi progetti",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/gtm",
+    "length": 9,
+    "keywords": "business google gtm it manager monitoring software startup strategia tag",
+    "id": "95"
+  },
+  {
+    "order": 96,
+    "title": "Cosa sono le Web API",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/cosa-sono-le-api",
+    "length": 10,
+    "keywords": "api business it software startup strategia",
+    "id": "96"
+  },
+  {
+    "order": 97,
+    "title": "Shock da funzionalità",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/shock-da-funzionalita",
+    "length": 13,
+    "keywords": "business cto it online software startup strategia technology tecnologia",
+    "id": "97"
+  },
+  {
+    "order": 98,
+    "title": "Traction",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/traction",
+    "length": 5,
+    "keywords": "business cto development it software startup traction",
+    "id": "98"
+  },
+  {
+    "order": 99,
+    "title": "Applicazioni Serverless",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/applicazioni-serverless",
+    "length": 8,
+    "keywords": "business cloud cto it serverless software",
+    "id": "99"
+  },
+  {
+    "order": 100,
+    "title": "Fai domande che contano davvero!",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/04-ask-questions",
+    "length": 7,
+    "keywords": "business cto it software strategia",
+    "id": "100"
+  },
+  {
+    "order": 101,
+    "title": "Raccolta Requisiti",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/podcast-03-requirements",
+    "length": 9,
+    "keywords": "business cto it online software startup strategia sviluppo team web",
+    "id": "101"
+  },
+  {
+    "order": 102,
+    "title": "Business Cases",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/02-Urtpyj",
+    "length": 11,
+    "keywords": "business cto it online software startup strategia sviluppo team web",
+    "id": "102"
+  },
+  {
+    "order": 103,
+    "title": "Errori nella scelta di una soluzione software",
+    "url": "https://www.spreaker.com/user/riccardo.mancinelli/01-GfsPej",
+    "length": 8,
+    "keywords": "business cto it online software startup strategia sviluppo team web",
+    "id": "103"
+  }
+]

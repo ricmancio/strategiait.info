@@ -1,0 +1,102 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import NewsletterCTA from '../components/NewsletterCTA.astro';
+import { getCollection } from 'astro:content';
+
+const entries = await getCollection('interviews');
+const interviews = entries.map((e) => e.data);
+---
+
+<BaseLayout title="Interviste e Contributi" description="Video interviste e contributi dal podcast Strategia IT">
+  <section class="container page-section">
+    <h1 class="page-title">Interviste e Contributi</h1>
+    <p class="page-sub">Video e apparizioni dal mondo Strategia IT: interviste, panel e collaborazioni con altri creator.</p>
+
+    <div class="interviews-grid">
+      {interviews.map((interview) => (
+        <div class="interview-card card">
+          <div class="embed-wrapper">
+            {interview.type === 'youtube' ? (
+              <iframe
+                src={`https://www.youtube.com/embed/${interview.embedId}`}
+                title={interview.title}
+                allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+                loading="lazy"
+              />
+            ) : (
+              <iframe
+                src={`https://widget.spreaker.com/player?episode_id=${interview.embedId}&theme=dark&autoplay=false&playlist=false${interview.coverUrl ? `&cover_image_url=${encodeURIComponent(interview.coverUrl)}` : ''}`}
+                title={interview.title}
+                loading="lazy"
+              />
+            )}
+          </div>
+          <h3 class="interview-title">{interview.title}</h3>
+        </div>
+      ))}
+    </div>
+
+    <NewsletterCTA />
+  </section>
+</BaseLayout>
+
+<style>
+  .page-section {
+    padding-top: 3rem;
+  }
+
+  .page-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+
+  .page-sub {
+    color: var(--color-text-muted);
+    margin-bottom: 2rem;
+  }
+
+  .interviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .interview-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    overflow: hidden;
+  }
+
+  .embed-wrapper {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    border-radius: 8px;
+    overflow: hidden;
+    background: var(--color-bg);
+  }
+
+  .embed-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+  }
+
+  .interview-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  @media (max-width: 768px) {
+    .interviews-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

@@ -1,0 +1,188 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EpisodeCard from '../components/EpisodeCard.astro';
+import NewsletterCTA from '../components/NewsletterCTA.astro';
+import { getCollection } from 'astro:content';
+
+const entries = await getCollection('episodes');
+const episodes = entries
+  .map((e) => e.data)
+  .sort((a, b) => a.order - b.order);
+---
+
+<BaseLayout title="Podcast">
+  <section class="hero">
+    <div class="container">
+      <h1 class="hero-title">
+        Diamo Voce alla<br />
+        <span class="highlight">Strategia IT</span>
+      </h1>
+      <p class="hero-sub">
+        Dal 2018, riflessioni e conversazioni su tecnologia, business e innovazione.
+        <strong>{episodes.length} episodi</strong> con imprenditori, CTO e professionisti del digitale.
+      </p>
+    </div>
+  </section>
+
+  <section class="container episodes-section">
+    <div class="search-wrapper">
+      <input
+        type="text"
+        class="search-box"
+        id="episode-search"
+        placeholder="Cerca episodi per titolo o keyword..."
+        aria-label="Cerca episodi"
+      />
+      <span class="search-count" id="search-count">{episodes.length} episodi</span>
+    </div>
+
+    <div class="episodes-grid" id="episodes-grid">
+      {episodes.map((ep: any) => (
+        <div class="episode-item" data-title={ep.title.toLowerCase()} data-keywords={ep.keywords.toLowerCase()}>
+          <EpisodeCard
+            order={ep.order}
+            totalEpisodes={episodes.length}
+            title={ep.title}
+            url={ep.url}
+            length={ep.length}
+            keywords={ep.keywords}
+            audioFile={ep.audioFile}
+          />
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="container about-section">
+    <div class="about-card card">
+      <h2 class="about-title">Il Progetto</h2>
+      <p>
+        Strategia IT nasce nel 2018 da un'idea di <a href="https://www.linkedin.com/in/ricmancio" target="_blank" rel="noopener"><strong>Riccardo Mancinelli</strong></a>: creare uno spazio
+        dove esplorare come la tecnologia può diventare un vero asset strategico per il business.
+        In oltre {episodes.length} episodi abbiamo dato voce a CTO, founder, designer e professionisti
+        del digitale italiano, raccogliendo esperienze concrete su cloud, DevOps, startup, product design
+        e molto altro.
+      </p>
+      <p>
+        Il podcast è un'iniziativa di <a href="https://refacturing.com" target="_blank" rel="noopener">Refacturing Lab</a>.
+      </p>
+    </div>
+  </section>
+
+  <div class="container">
+    <NewsletterCTA />
+  </div>
+</BaseLayout>
+
+<script>
+  const searchInput = document.getElementById('episode-search') as HTMLInputElement;
+  const grid = document.getElementById('episodes-grid')!;
+  const countEl = document.getElementById('search-count')!;
+  const items = grid.querySelectorAll('.episode-item');
+
+  searchInput?.addEventListener('input', () => {
+    const query = searchInput.value.toLowerCase().trim();
+    let visible = 0;
+
+    items.forEach((item) => {
+      const el = item as HTMLElement;
+      const title = el.dataset.title || '';
+      const keywords = el.dataset.keywords || '';
+      const match = !query || title.includes(query) || keywords.includes(query);
+      el.style.display = match ? '' : 'none';
+      if (match) visible++;
+    });
+
+    countEl.textContent = `${visible} episod${visible === 1 ? 'io' : 'i'}`;
+  });
+</script>
+
+<style>
+  .hero {
+    padding: 4rem 0 2rem;
+    text-align: center;
+  }
+
+  .hero-title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+  }
+
+  .highlight {
+    color: var(--color-primary);
+  }
+
+  .hero-sub {
+    color: var(--color-text-muted);
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .episodes-section {
+    padding-top: 2rem;
+  }
+
+  .search-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .search-count {
+    color: var(--color-text-muted);
+    font-size: 0.85rem;
+    font-family: var(--font-mono);
+    white-space: nowrap;
+  }
+
+  .episodes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 1.25rem;
+  }
+
+  .about-section {
+    margin-top: 3rem;
+  }
+
+  .about-card {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .about-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+  }
+
+  .about-card p {
+    color: var(--color-text-muted);
+    line-height: 1.8;
+    margin-bottom: 0.75rem;
+  }
+
+  .about-card p:last-child {
+    margin-bottom: 0;
+  }
+
+  @media (max-width: 768px) {
+    .hero-title {
+      font-size: 2rem;
+    }
+    .episodes-grid {
+      grid-template-columns: 1fr;
+    }
+    .search-wrapper {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    .search-count {
+      text-align: center;
+    }
+  }
+</style>

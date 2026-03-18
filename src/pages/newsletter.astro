@@ -1,0 +1,198 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const substackUrl = 'https://stackdecisions.substack.com';
+---
+
+<BaseLayout title="Stack Decisions" description="Stack Decisions — the English newsletter from Strategia IT. IT strategy insights for a global audience.">
+  <section class="container page-section">
+    <div class="newsletter-page">
+      <h1 class="page-title">Stack Decisions</h1>
+      <p class="page-intro">
+        Il podcast è in italiano. La newsletter è in inglese: ogni settimana prendiamo gli insight
+        dalle nostre interviste e li rielaboriamo per un pubblico internazionale.
+      </p>
+
+      <div class="lang-badge">
+        <span class="badge-it">Podcast IT</span>
+        <span class="badge-arrow">&rarr;</span>
+        <span class="badge-en">Newsletter EN</span>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature">
+          <span class="feature-icon">&#127760;</span>
+          <h3>Global Perspective</h3>
+          <p>Insight dal mondo tech italiano, rielaborati e arricchiti con risorse internazionali per un pubblico globale.</p>
+        </div>
+        <div class="feature">
+          <span class="feature-icon">&#128161;</span>
+          <h3>Actionable Strategy</h3>
+          <p>Ogni numero parte da un tema del podcast e lo trasforma in takeaway concreti su tecnologia e business.</p>
+        </div>
+        <div class="feature">
+          <span class="feature-icon">&#127793;</span>
+          <h3>Premium Content</h3>
+          <p>Approfondimenti esclusivi, casi studio e risorse curate per chi vuole fare scelte IT consapevoli.</p>
+        </div>
+      </div>
+
+      <div class="cta-block">
+        <a href={substackUrl} target="_blank" rel="noopener" class="btn-subscribe">
+          Subscribe Free on Substack &rarr;
+        </a>
+        <p class="cta-note">No spam. Unsubscribe anytime.</p>
+      </div>
+
+      <div class="monetization-note">
+        <h2>Supporta il Podcast</h2>
+        <p>
+          Strategia IT è un progetto indipendente. Con l'abbonamento premium su Substack puoi
+          accedere a contenuti esclusivi e sostenere la produzione di nuovi episodi e interviste.
+        </p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-section {
+    padding-top: 3rem;
+  }
+
+  .newsletter-page {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .page-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+  }
+
+  .page-intro {
+    font-size: 1.15rem;
+    color: var(--color-text-muted);
+    margin-bottom: 2rem;
+  }
+
+  .lang-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-bottom: 3rem;
+  }
+
+  .badge-it {
+    background: rgba(56, 189, 248, 0.15);
+    color: var(--color-primary);
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+  }
+
+  .badge-en {
+    background: rgba(244, 114, 182, 0.15);
+    color: var(--color-accent);
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+  }
+
+  .badge-arrow {
+    color: var(--color-text-muted);
+    font-size: 1.2rem;
+  }
+
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+    text-align: left;
+  }
+
+  .feature {
+    background: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+  }
+
+  .feature-icon {
+    font-size: 1.5rem;
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+
+  .feature h3 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+
+  .feature p {
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+    line-height: 1.5;
+  }
+
+  .cta-block {
+    margin-bottom: 3rem;
+  }
+
+  .btn-subscribe {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--color-primary-dark), #7c3aed);
+    color: white;
+    padding: 1rem 2.5rem;
+    border-radius: var(--radius);
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .btn-subscribe:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(56, 189, 248, 0.3);
+    color: white;
+  }
+
+  .cta-note {
+    color: var(--color-text-muted);
+    font-size: 0.8rem;
+    margin-top: 0.75rem;
+  }
+
+  .monetization-note {
+    background: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    padding: 2rem;
+    text-align: left;
+  }
+
+  .monetization-note h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .monetization-note p {
+    color: var(--color-text-muted);
+    line-height: 1.7;
+  }
+
+  @media (max-width: 768px) {
+    .features-grid {
+      grid-template-columns: 1fr;
+    }
+    .page-title {
+      font-size: 2rem;
+    }
+  }
+</style>

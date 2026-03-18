@@ -1,0 +1,100 @@
+---
+interface Props {
+  order: number;
+  totalEpisodes: number;
+  title: string;
+  url: string;
+  length: number;
+  keywords: string;
+  audioFile?: string;
+}
+
+const { order, totalEpisodes, title, url, length, keywords, audioFile } = Astro.props;
+
+const keywordList = keywords
+  .split(' ')
+  .filter((k) => k.length > 0)
+  .slice(0, 6);
+
+const formatDuration = (min: number) => {
+  if (min < 60) return `${min} min`;
+  const h = Math.floor(min / 60);
+  const m = min % 60;
+  return m > 0 ? `${h}h ${m}m` : `${h}h`;
+};
+---
+
+<article class="episode-card card">
+  <div class="episode-header">
+    <span class="episode-number">#{String(totalEpisodes - order + 1).padStart(3, '0')}</span>
+    <span class="episode-duration">{formatDuration(length)}</span>
+  </div>
+  <h3 class="episode-title">{title}</h3>
+  {keywordList.length > 0 && (
+    <div class="episode-tags">
+      {keywordList.map((kw) => (
+        <span class="tag">{kw}</span>
+      ))}
+    </div>
+  )}
+  <div class="episode-actions">
+    {audioFile ? (
+      <div class="audio-player">
+        <audio controls preload="none">
+          <source src={audioFile} type="audio/mpeg" />
+        </audio>
+      </div>
+    ) : (
+      <a href={url} target="_blank" rel="noopener" class="listen-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        Ascolta su Spreaker
+      </a>
+    )}
+  </div>
+</article>
+
+<style>
+  .episode-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .episode-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .episode-duration {
+    color: var(--color-text-muted);
+    font-size: 0.8rem;
+    font-family: var(--font-mono);
+  }
+
+  .episode-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  .episode-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+
+  .listen-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--color-primary);
+    padding: 0.5rem 0;
+  }
+
+  .listen-link:hover {
+    color: var(--color-accent);
+  }
+</style>
