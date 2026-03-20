@@ -37,3 +37,9 @@ src/
   pages/         # Pagine del sito
   styles/        # CSS globali
 ```
+
+## 📬 Segui il Build Log
+
+Documento ogni esperimento, feature e lezione imparata costruendo strategiait.info nella mia newsletter settimanale.
+
+[![Stack Decisions](https://img.shields.io/badge/Stack%20Decisions-Segui%20il%20viaggio-orange?style=flat-square&logo=substack)](https://stackdecisions.substack.com)
