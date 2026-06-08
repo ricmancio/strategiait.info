@@ -7,10 +7,13 @@ const episodes = defineCollection({
     order: z.number(),
     spreakerId: z.number().optional(),
     title: z.string(),
-    url: z.string().url(),
-    length: z.number(),
+    url: z.string().url().optional(),
+    length: z.number().optional(),
     keywords: z.string(),
     audioFile: z.string().optional(),
+    special: z.boolean().optional(),
+    youtubeId: z.string().optional(),
+    category: z.string().optional(),
   }),
 });
 

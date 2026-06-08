@@ -2,13 +2,15 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import EpisodeCard from '../components/EpisodeCard.astro';
 import NewsletterCTA from '../components/NewsletterCTA.astro';
-import AnnouncementBanner from '../components/AnnouncementBanner.astro';
 import { getCollection } from 'astro:content';
 
 const entries = await getCollection('episodes');
 const episodes = entries
   .map((e) => e.data)
   .sort((a, b) => a.order - b.order);
+
+const totalCount = episodes.length;
+const numberedCount = episodes.filter((e: any) => !e.special).length;
 ---
 
 <BaseLayout title="Podcast">
@@ -20,14 +22,10 @@ const episodes = entries
       </h1>
       <p class="hero-sub">
         Dal 2018, riflessioni e conversazioni su tecnologia, business e innovazione.
-        <strong>{episodes.length} episodi</strong> con imprenditori, CTO e professionisti del digitale.
+        <strong>{totalCount} episodi</strong> con imprenditori, CTO e professionisti del digitale.
       </p>
     </div>
   </section>
-
-  <div class="container">
-    <AnnouncementBanner />
-  </div>
 
   <section class="container episodes-section">
     <div class="search-wrapper">
@@ -38,20 +36,23 @@ const episodes = entries
         placeholder="Cerca episodi per titolo o keyword..."
         aria-label="Cerca episodi"
       />
-      <span class="search-count" id="search-count">{episodes.length} episodi</span>
+      <span class="search-count" id="search-count">{totalCount} episodi</span>
     </div>
 
     <div class="episodes-grid" id="episodes-grid">
       {episodes.map((ep: any) => (
-        <div class="episode-item" data-title={ep.title.toLowerCase()} data-keywords={ep.keywords.toLowerCase()}>
+        <div class:list={['episode-item', { featured: ep.special }]} data-title={ep.title.toLowerCase()} data-keywords={ep.keywords.toLowerCase()}>
           <EpisodeCard
             order={ep.order}
-            totalEpisodes={episodes.length}
+            totalEpisodes={numberedCount}
             title={ep.title}
             url={ep.url}
             length={ep.length}
             keywords={ep.keywords}
             audioFile={ep.audioFile}
+            special={ep.special}
+            youtubeId={ep.youtubeId}
+            category={ep.category}
           />
         </div>
       ))}
@@ -64,7 +65,7 @@ const episodes = entries
       <p>
         Strategia IT nasce nel 2018 da un'idea di <a href="https://www.linkedin.com/in/ricmancio" target="_blank" rel="noopener"><strong>Riccardo Mancinelli</strong></a>: creare uno spazio
         dove esplorare come la tecnologia può diventare un vero asset strategico per il business.
-        In oltre {episodes.length} episodi abbiamo dato voce a CTO, founder, designer e professionisti
+        In oltre {totalCount} episodi abbiamo dato voce a CTO, founder, designer e professionisti
         del digitale italiano, raccogliendo esperienze concrete su cloud, DevOps, startup, product design
         e molto altro.
       </p>
@@ -148,6 +149,11 @@ const episodes = entries
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
     gap: 1.25rem;
+    align-items: start;
+  }
+
+  .episode-item.featured {
+    grid-column: 1 / -1;
   }
 
   .about-section {

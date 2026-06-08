@@ -3,13 +3,16 @@ interface Props {
   order: number;
   totalEpisodes: number;
   title: string;
-  url: string;
-  length: number;
+  url?: string;
+  length?: number;
   keywords: string;
   audioFile?: string;
+  special?: boolean;
+  youtubeId?: string;
+  category?: string;
 }
 
-const { order, totalEpisodes, title, url, length, keywords, audioFile } = Astro.props;
+const { order, totalEpisodes, title, url, length, keywords, audioFile, special, youtubeId, category } = Astro.props;
 
 const keywordList = keywords
   .split(' ')
@@ -24,33 +27,54 @@ const formatDuration = (min: number) => {
 };
 ---
 
-<article class="episode-card card">
-  <div class="episode-header">
-    <span class="episode-number">#{String(totalEpisodes - order + 1).padStart(3, '0')}</span>
-    <span class="episode-duration">{formatDuration(length)}</span>
-  </div>
-  <h3 class="episode-title">{title}</h3>
-  {keywordList.length > 0 && (
-    <div class="episode-tags">
-      {keywordList.map((kw) => (
-        <span class="tag">{kw}</span>
-      ))}
+<article class:list={['episode-card', 'card', { special }]}>
+  <div class="episode-content">
+    <div class="episode-header">
+      {special ? (
+        <span class="episode-special-badge">{category ?? 'Speciale'}</span>
+      ) : (
+        <span class="episode-number">#{String(totalEpisodes - order + 1).padStart(3, '0')}</span>
+      )}
+      {length != null && <span class="episode-duration">{formatDuration(length)}</span>}
     </div>
-  )}
-  <div class="episode-actions">
-    {audioFile ? (
-      <div class="audio-player">
-        <audio controls preload="none">
-          <source src={audioFile} type="audio/mpeg" />
-        </audio>
+    <h3 class="episode-title">{title}</h3>
+    {keywordList.length > 0 && (
+      <div class="episode-tags">
+        {keywordList.map((kw) => (
+          <span class="tag">{kw}</span>
+        ))}
       </div>
-    ) : (
-      <a href={url} target="_blank" rel="noopener" class="listen-link">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-        Ascolta su Spreaker
-      </a>
+    )}
+    {!(special && youtubeId) && (
+      <div class="episode-actions">
+        {audioFile ? (
+          <div class="audio-player">
+            <audio controls preload="none">
+              <source src={audioFile} type="audio/mpeg" />
+            </audio>
+          </div>
+        ) : (
+          <a href={url} target="_blank" rel="noopener" class="listen-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            Ascolta su Spreaker
+          </a>
+        )}
+      </div>
     )}
   </div>
+  {special && youtubeId && (
+    <div class="episode-video">
+      <iframe
+        src={`https://www.youtube.com/embed/${youtubeId}`}
+        title={title}
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+        loading="lazy"
+      ></iframe>
+    </div>
+  )}
 </article>
 
 <style>
@@ -58,6 +82,56 @@ const formatDuration = (min: number) => {
     display: flex;
     flex-direction: column;
     gap: 0.75rem;
+  }
+
+  .episode-content {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .episode-card.special {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+    gap: 1.5rem;
+    align-items: center;
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 1px var(--color-accent);
+  }
+
+  @media (max-width: 768px) {
+    .episode-card.special {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .episode-special-badge {
+    display: inline-flex;
+    align-items: center;
+    background: var(--color-accent);
+    color: var(--color-bg);
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+  }
+
+  .episode-video {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .episode-video iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
   }
 
   .episode-header {
