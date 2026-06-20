@@ -9,6 +9,15 @@
     "id": "special-1"
   },
   {
+    "order": -1,
+    "title": "Lavorare nel Tech",
+    "special": true,
+    "category": "Lavorare nel Tech",
+    "youtubeId": "X99bO2ZtZ0g",
+    "keywords": "techcompenso fabrizio lallo lavorare tech",
+    "id": "special-2"
+  },
+  {
     "order": 1,
     "title": "Zwap: Networking Made Easy",
     "url": "https://www.spreaker.com/user/riccardo.mancinelli/zwap",
