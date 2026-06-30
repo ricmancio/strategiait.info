@@ -1,5 +1,14 @@
 [
   {
+    "order": -2,
+    "title": "Welyk - Guido Penta ospite di Strategia IT",
+    "special": true,
+    "category": "Lavorare nel Tech",
+    "youtubeId": "-xWHTCzacXY",
+    "keywords": "welyk guido penta lavorare tech",
+    "id": "special-3"
+  },
+  {
     "order": 0,
     "title": "Full Remote nel mondo Tech | @fullremoteit feat. Francesco Napoletano",
     "special": true,
